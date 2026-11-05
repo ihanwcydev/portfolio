@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Roihan Wicahyo — Civil Engineering × hanvisuals × Vibecoding</title>
+  <meta name="description" content="Portofolio resmi Muhammad Roihan Wicahyo — Mahasiswa Teknik Sipil FT Universitas Brawijaya, Founder hanvisuals Creative Studio, dan Vibecoder." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Primary Sans) & Newsreader / Playfair Display (Editorial Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Configuration & Design Tokens (from DESIGN.md) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F8F7F4',       // Base Light Canvas (Warm Alabaster)
+            cream: '#EFECE6',        // Secondary Surface (Cream Card)
+            obsidian: '#111312',     // Deep Contrast Surface (Obsidian / Dark Charcoal)
+            butter: {
+              DEFAULT: '#F2CD68',    // Primary Accent (Warm Golden Butter)
+              hover: '#E2BD54',      // Primary Accent Hover
+              subtle: '#FDF5DF',     // Subtle Accent Yellow (Muted Cream)
+            },
+            slateEng: '#2C3E50',     // Engineering Slate
+            ink: {
+              DEFAULT: '#181A18',    // Text Primary (Dark)
+              light: '#F7F7F7',      // Text Primary (Light)
+              muted: '#6E726E',      // Text Secondary / Muted
+              darkMuted: '#A5A9A5',  // Text Secondary on Dark
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            serif: ['"Newsreader"', '"Playfair Display"', 'Georgia', 'serif'],
+          },
+          transitionTimingFunction: {
+            'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-canvas: #F8F7F4;
+      --bg-cream: #EFECE6;
+      --bg-obsidian: #111312;
+      --accent-butter: #F2CD68;
+      --accent-butter-hover: #E2BD54;
+      --accent-subtle: #FDF5DF;
+      --eng-slate: #2C3E50;
+      --text-primary: #181A18;
+      --text-muted: #6E726E;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-canvas);
+      overflow-x: hidden;
+    }
+
+    /* Editorial subtle grid texture */
+    .bg-editorial-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(24, 26, 24, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(24, 26, 24, 0.03) 1px, transparent 1px);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F7F4;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5D1C8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #181A18;
+    }
+
+    /* Card Hover Lift from DESIGN.md 6.1 */
+    .editorial-card {
+      transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .editorial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px -10px rgba(17, 19, 18, 0.10), 0 8px 16px -6px rgba(17, 19, 18, 0.05);
+    }
+    .editorial-card:active {
+      transform: scale(0.985) translateY(0);
+    }
+
+    /* Primary Button Micro-interaction from DESIGN.md 6.2 */
+    .btn-butter {
+      background-color: #F2CD68;
+      color: #111312;
+      transition: all 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-butter:hover {
+      background-color: #E2BD54;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -4px rgba(242, 205, 104, 0.55);
+    }
+    .btn-butter:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink antialiased selection:bg-butter selection:text-obsidian">
+
+  <!-- ===================================================================== -->
+  <!-- 3.1 STICKY HEADER & NAVIGATION (ORIXO Editorial Style)                -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-[#F8F7F4]/85 border-b border-black/[0.06] transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Left: Brand Mark & Availability Status -->
+      <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-9 h-9 rounded-full bg-obsidian text-butter flex items-center justify-center font-serif italic text-lg font-medium shadow-sm group-hover:scale-105 transition-transform">
+          R
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-2">
+            <span class="font-bold tracking-tight text-base text-ink">ROIHAN</span>
+            <span class="text-xs text-ink-muted font-medium">×</span>
+            <span class="font-serif italic text-base font-medium text-ink">hanvisuals</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            <span class="text-[11px] font-medium text-ink-muted tracking-wide">Available for Projects</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Center (Desktop): Minimalist Navigation Links -->
+      <nav class="hidden md:flex items-center gap-1 bg-cream/80 p-1.5 rounded-full border border-black/[0.05]">
+        <a href="#home" class="px-4 py-1.5 rounded-full text-xs font-medium text-ink hover:bg-white hover:shadow-sm transition-all">Home</a>
+        <a href="#works" class="px-4 py-1.5 rounded-full text-xs font-medium text-ink-muted hover:text-ink hover:bg-white hover:shadow-sm transition-all">Works</a>
+        <a href="#about" class="px-4 py-1.5 rounded-full text-xs font-medium text-ink-muted hover:text-ink hover:bg-white hover:shadow-sm transition-all">About & Profile</a>
+        <a href="#skills" class="px-4 py-1.5 rounded-full text-xs font-medium text-ink-muted hover:text-ink hover:bg-white hover:shadow-sm transition-all">Skills</a>
+        <a href="#contact" class="px-4 py-1.5 rounded-full text-xs font-medium text-ink-muted hover:text-ink hover:bg-white hover:shadow-sm transition-all">Contact</a>
+      </nav>
+
+      <!-- Right: Capsule CTA Button & Mobile Menu Trigger -->
+      <div class="flex items-center gap-2.5">
+        <a href="#contact" class="btn-butter rounded-full px-5 py-2.5 font-semibold text-xs tracking-wide inline-flex items-center gap-2 shadow-sm">
+          <span>Contact Us</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden w-10 h-10 rounded-full bg-butter text-obsidian flex items-center justify-center active:scale-95 transition-transform">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-canvas border-b border-black/[0.08] px-6 pt-3 pb-6 space-y-3">
+      <div class="flex flex-col space-y-1">
+        <a href="#home" class="mobile-nav-link py-2.5 px-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream">Home</a>
+        <a href="#works" class="mobile-nav-link py-2.5 px-3 rounded-xl text-sm font-medium text-ink-muted hover:bg-cream hover:text-ink">Featured Works</a>
+        <a href="#about" class="mobile-nav-link py-2.5 px-3 rounded-xl text-sm font-medium text-ink-muted hover:bg-cream hover:text-ink">About & Data Pribadi</a>
+        <a href="#skills" class="mobile-nav-link py-2.5 px-3 rounded-xl text-sm font-medium text-ink-muted hover:bg-cream hover:text-ink">Skills & Software</a>
+        <a href="#contact" class="mobile-nav-link py-2.5 px-3 rounded-xl text-sm font-medium text-ink-muted hover:bg-cream hover:text-ink">Contact</a>
+      </div>
+      <div class="pt-2 border-t border-black/[0.06] flex items-center gap-2">
+        <a href="https://wa.me/6281334535073?text=Halo%20Roihan,%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20proyek/kolaborasi." target="_blank" rel="noopener" class="flex-1 btn-butter text-center py-2.5 rounded-full text-xs font-semibold">
+          WhatsApp Direct
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=muhammadroihannn@gmail.com" target="_blank" rel="noopener" class="flex-1 bg-obsidian text-white text-center py-2.5 rounded-full text-xs font-semibold">
+          Send Email
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 3.2 HERO SECTION (ORIXO Editorial Split + Interactive Portrait Frame) -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative pt-10 pb-20 md:pt-16 md:pb-28 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Top Editorial Split Header (Mirrors Reference Image 1) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-10 md:mb-14">
+        
+        <!-- Left Column: Pill Tag & Display Headline -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-butter-subtle border border-butter/50 text-[11px] uppercase tracking-widest font-semibold text-ink">
+            <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
+            <span>CIVIL ENGINEERING FT-UB × HANVISUALS × VIBECODING</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-ink leading-[1.08]">
+            Engineering precision meets <span class="font-serif italic font-normal text-ink/85">cinematic vision</span> &amp; modern code.
+          </h1>
+        </div>
+
+        <!-- Right Column: Sub-headline & Quick Action Pills -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-6 lg:pl-4">
+          <p class="text-sm sm:text-base leading-relaxed text-ink-muted">
+            Halo, saya <strong class="text-ink font-semibold">Muhammad Roihan Wicahyo</strong> — Mahasiswa Semester 5 Teknik Sipil <strong class="text-ink font-medium">Universitas Brawijaya</strong>, Founder studio kreatif <span class="font-serif italic text-ink text-base">hanvisuals</span>, dan <strong class="text-ink font-medium">Vibecoder</strong> yang memadukan logika struktural dengan estetika visual.
+          </p>
+
+          <!-- CTA Buttons (WhatsApp, Email, Instagram) -->
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#works" class="btn-butter rounded-full px-6 py-3 text-xs font-semibold tracking-wide inline-flex items-center gap-2 shadow-sm">
+              <span>Explore Works</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+            <a id="ctaWhatsappHero" href="https://wa.me/6281334535073?text=Halo%20Roihan,%20saya%20melihat%20website%20portofolio%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener" class="rounded-full px-5 py-3 bg-white border border-black/10 text-xs font-semibold text-ink hover:bg-cream hover:-translate-y-0.5 active:scale-95 transition-all inline-flex items-center gap-2 shadow-sm">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=muhammadroihannn@gmail.com" target="_blank" rel="noopener" class="rounded-full px-4 py-3 bg-white border border-black/10 text-xs font-semibold text-ink hover:bg-cream hover:-translate-y-0.5 active:scale-95 transition-all inline-flex items-center gap-1.5 shadow-sm">
+              <i data-lucide="mail" class="w-3.5 h-3.5 text-ink-muted"></i>
+              <span>Email</span>
+            </a>
+            <a href="https://www.instagram.com/hanvisuals._?vrfl=MWhkOGE0cGYzajAwOA%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="rounded-full px-4 py-3 bg-white border border-black/10 text-xs font-semibold text-ink hover:bg-cream hover:-translate-y-0.5 active:scale-95 transition-all inline-flex items-center gap-1.5 shadow-sm">
+              <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-600"></i>
+              <span>@hanvisuals</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Centerpiece Feature Banner (Mirrors Reference Image 2 Dark Editorial Card + Portrait Switcher) -->
+      <div class="relative rounded-3xl overflow-hidden bg-obsidian text-ink-light shadow-2xl border border-white/10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          
+          <!-- Left Narrative Inside Banner -->
+          <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 flex flex-col justify-between relative z-10">
+            <!-- Top Mini Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-white/10">
+              <div class="flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-butter"></span>
+                <span class="text-xs uppercase tracking-widest text-ink-darkMuted font-semibold">PORTFOLIO DOSSIER • 2026</span>
+              </div>
+              <div class="inline-flex items-center gap-2 text-xs text-ink-darkMuted bg-white/5 px-3 py-1 rounded-full border border-white/10">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-butter"></i>
+                <span>Kediri &amp; Malang, Indonesia</span>
+              </div>
+            </div>
+
+            <!-- Main Editorial Quote / Intro -->
+            <div class="my-8 sm:my-10 space-y-5">
+              <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-medium tracking-tight leading-[1.15] text-white">
+                Hi, I'm Muhammad Roihan Wicahyo — building <span class="font-serif italic font-normal text-butter">structural clarity</span> &amp; visual impact.
+              </h2>
+              <p class="text-sm sm:text-base text-ink-darkMuted leading-relaxed max-w-2xl">
+                Menggabungkan ketelitian analisis struktur <strong class="text-white font-medium">Teknik Sipil FT-UB</strong> (Revit, AutoCAD, SAP2000), arahan sinematik <strong class="text-white font-medium">hanvisuals</strong> (CapCut, Lightroom, Photoshop), serta kecepatan eksekusi <strong class="text-white font-medium">Vibecoding</strong> untuk menghasilkan karya teknis dan visual berstandar profesional.
+              </p>
+            </div>
+
+            <!-- Bottom Controls: CTA + Interactive Persona Photo Switcher -->
+            <div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <a href="#about" class="btn-butter rounded-full px-5 py-2.5 text-xs font-semibold inline-flex items-center gap-2">
+                  <span>Lihat Profil Lengkap</span>
+                  <i data-lucide="user-check" class="w-3.5 h-3.5"></i>
+                </a>
+                <a href="#contact" class="rounded-full px-5 py-2.5 text-xs font-semibold text-white border border-white/20 hover:bg-white/10 transition-colors">
+                  Contact Us
+                </a>
+              </div>
+
+              <!-- Persona Mode Switcher for Portrait -->
+              <div class="flex flex-col gap-1.5">
+                <span class="text-[10px] uppercase tracking-widest text-ink-darkMuted font-semibold">Switch Portrait Persona:</span>
+                <div class="inline-flex bg-white/[0.07] p-1 rounded-full border border-white/10">
+                  <button type="button" onclick="switchHeroPortrait('editorial')" id="portraitBtn-editorial" class="portrait-switch-btn px-3 py-1 rounded-full text-[11px] font-semibold bg-butter text-obsidian transition-all">
+                    Executive
+                  </button>
+                  <button type="button" onclick="switchHeroPortrait('engineering')" id="portraitBtn-engineering" class="portrait-switch-btn px-3 py-1 rounded-full text-[11px] font-medium text-ink-darkMuted hover:text-white transition-all">
+                    Civil Eng (FT-UB)
+                  </button>
+                  <button type="button" onclick="switchHeroPortrait('creative')" id="portraitBtn-creative" class="portrait-switch-btn px-3 py-1 rounded-full text-[11px] font-medium text-ink-darkMuted hover:text-white transition-all">
+                    Creative
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Portrait Column -->
+          <div class="lg:col-span-5 relative min-h-[380px] sm:min-h-[460px] lg:min-h-[540px] bg-[#1A1D1B] overflow-hidden group">
+            <img 
+              id="heroPortraitImg"
+              src="assets/images/roihan-editorial-blazer.jpg" 
+              alt="Muhammad Roihan Wicahyo — Professional Portrait" 
+              class="w-full h-full object-cover object-top transition-all duration-500 ease-editorial group-hover:scale-[1.02]"
+            />
+            <!-- Subtle gradient vignette -->
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent lg:bg-gradient-to-r lg:from-obsidian/40 lg:via-transparent lg:to-transparent"></div>
+
+            <!-- Floating Caption Badge on Portrait -->
+            <div class="absolute bottom-5 left-5 right-5 sm:left-auto sm:right-5 bg-obsidian/85 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 max-w-xs shadow-lg">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-butter text-obsidian flex items-center justify-center shrink-0">
+                  <i id="heroBadgeIcon" data-lucide="award" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <p id="heroBadgeTitle" class="text-xs font-semibold text-white">Muhammad Roihan Wicahyo</p>
+                  <p id="heroBadgeSubtitle" class="text-[11px] text-ink-darkMuted">Editorial Studio Retouch • Original Identity</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-cream/80 border border-black/[0.06] rounded-2xl p-5 flex flex-col justify-between">
+          <span class="text-[11px] uppercase tracking-widest text-ink-muted font-semibold">Academic Focus</span>
+          <p class="text-xl sm:text-2xl font-semibold text-ink mt-2">Semester 5</p>
+          <span class="text-xs text-ink-muted mt-1">Teknik Sipil FT Universitas Brawijaya</span>
+        </div>
+        <div class="bg-cream/80 border border-black/[0.06] rounded-2xl p-5 flex flex-col justify-between">
+          <span class="text-[11px] uppercase tracking-widest text-ink-muted font-semibold">Creative Studio</span>
+          <p class="text-xl sm:text-2xl font-serif italic font-medium text-ink mt-2">hanvisuals</p>
+          <span class="text-xs text-ink-muted mt-1">Cinematic Video, Reels &amp; Visual Design</span>
+        </div>
+        <div class="bg-cream/80 border border-black/[0.06] rounded-2xl p-5 flex flex-col justify-between">
+          <span class="text-[11px] uppercase tracking-widest text-ink-muted font-semibold">Core Software</span>
+          <p class="text-xl sm:text-2xl font-semibold text-ink mt-2">12+ Tools</p>
+          <span class="text-xs text-ink-muted mt-1">Revit, SAP2000, AutoCAD, CapCut, Adobe</span>
+        </div>
+        <div class="bg-cream/80 border border-black/[0.06] rounded-2xl p-5 flex flex-col justify-between">
+          <span class="text-[11px] uppercase tracking-widest text-ink-muted font-semibold">Modern Tech</span>
+          <p class="text-xl sm:text-2xl font-semibold text-ink mt-2">Vibecoding</p>
+          <span class="text-xs text-ink-muted mt-1">AI-Assisted Web &amp; Workflow Automation</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3.3 FEATURED WORKS / SHOWCASE SECTION (Interactive Filter + Modal)    -->
+  <!-- ===================================================================== -->
+  <section id="works" class="py-20 md:py-28 bg-cream/60 border-y border-black/[0.06]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Heading (Mirrors Reference Image 1 Centered Header) -->
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink-muted">
+          <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
+          <span>FEATURED WORKS &amp; ARCHIVE</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-ink">
+          Selected works across <span class="font-serif italic font-normal">three disciplines</span>
+        </h2>
+        <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+          Eksplorasi kurasi karya mulai dari produksi video sinematik <strong class="text-ink font-medium">hanvisuals</strong>, permodelan struktur <strong class="text-ink font-medium">Teknik Sipil</strong>, hingga aplikasi interaktif hasil <strong class="text-ink font-medium">Vibecoding</strong>.
+        </p>
+      </div>
+
+      <!-- Client-Side Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-12" role="tablist" aria-label="Filter kategori karya">
+        <button type="button" onclick="filterProjects('all')" data-filter="all" class="filter-pill active-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-obsidian text-white shadow-sm active:scale-95">
+          All Works
+        </button>
+        <button type="button" onclick="filterProjects('visual')" data-filter="visual" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-white text-ink-muted hover:text-ink border border-black/[0.08] active:scale-95">
+          Visual &amp; Media (hanvisuals)
+        </button>
+        <button type="button" onclick="filterProjects('civil')" data-filter="civil" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-white text-ink-muted hover:text-ink border border-black/[0.08] active:scale-95">
+          Civil Engineering
+        </button>
+        <button type="button" onclick="filterProjects('vibecoding')" data-filter="vibecoding" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-white text-ink-muted hover:text-ink border border-black/[0.08] active:scale-95">
+          Vibecoding &amp; Tech
+        </button>
+      </div>
+
+      <!-- Dynamic Project Card Grid (Populated from modular JS array - 4 Curated Works) -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3.4 ABOUT & PERSONAL PROFILE SECTION (ORIXO Mission Slider + Bio)     -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-20 md:py-28 bg-canvas">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+      <!-- Top Editorial Mission Card (Mirrors Reference Image 2 "My mission..." layout) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-black/[0.07] shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <!-- Left: Mission Narrative + ORIXO Pagination Arrows -->
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-8">
+            <div class="flex items-center justify-between">
+              <span id="storySlideTag" class="text-xs font-serif italic text-ink-muted">Mission &amp; Identity — 01 / 03</span>
+              <span class="px-3 py-1 rounded-full bg-butter-subtle text-[11px] font-semibold text-ink">FT Universitas Brawijaya</span>
+            </div>
+
+            <div class="space-y-4 min-h-[180px] flex flex-col justify-center">
+              <h3 id="storySlideTitle" class="text-2xl sm:text-3xl lg:text-4xl font-medium tracking-tight text-ink leading-snug">
+                <span class="font-serif italic font-normal text-ink-muted">My mission</span> is to bridge rigorous civil engineering structure with compelling cinematic storytelling and modern digital tools.
+              </h3>
+              <p id="storySlideDesc" class="text-sm sm:text-base text-ink-muted leading-relaxed">
+                Sebagai mahasiswa Semester 5 Teknik Sipil di Fakultas Teknik Universitas Brawijaya, saya terbiasa memecahkan persoalan struktur dengan presisi numerik—dan membawa disiplin yang sama saat menggarap produksi visual di <strong class="text-ink">hanvisuals</strong> maupun merancang web melalui <strong class="text-ink">Vibecoding</strong>.
+              </p>
+            </div>
+
+            <!-- ORIXO-style Square Prev/Next Controls (Yellow / Black) -->
+            <div class="flex items-center justify-between pt-4 border-t border-black/[0.06]">
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="changeStorySlide(-1)" aria-label="Slide sebelumnya" class="w-10 h-10 rounded-lg bg-butter text-obsidian flex items-center justify-center hover:bg-butter-hover active:scale-95 transition-all">
+                  <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                </button>
+                <div class="flex items-center gap-1.5 px-2" id="storyDots">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-black/20"></span>
+                  <span class="w-1.5 h-1.5 rounded-full bg-black/20"></span>
+                </div>
+                <button type="button" onclick="changeStorySlide(1)" aria-label="Slide selanjutnya" class="w-10 h-10 rounded-lg bg-obsidian text-white flex items-center justify-center hover:bg-black/80 active:scale-95 transition-all">
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <span id="storyPhotoCaption" class="text-xs text-ink-muted font-medium">Kunjungan Lapangan &amp; Precast Site — HMS FT-UB</span>
+            </div>
+          </div>
+
+          <!-- Right: Authentic Engineering & Studio Photo Frame -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-cream border border-black/[0.08] shadow-md group">
+              <img 
+                id="storySlideImg"
+                src="assets/images/roihan-site-grade.jpg" 
+                alt="Muhammad Roihan Wicahyo — Civil Engineering FT-UB" 
+                class="w-full h-full object-cover object-center transition-all duration-500 group-hover:scale-105"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                <div>
+                  <p id="storyImgBadgeTitle" class="text-xs font-semibold">HMS FT-UB • Wika Beton Site Visit</p>
+                  <p id="storyImgBadgeSub" class="text-[11px] text-white/80">Civil Engineering Field Documentation</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-butter text-obsidian text-[10px] font-bold uppercase tracking-wider">Authentic</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Personal Biodata & Academic Identity Card (Requested Personal Data) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left 5 Cols: Secondary Portrait & Quick Identity Card -->
+        <div class="lg:col-span-5 bg-obsidian text-white rounded-3xl p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+          <div class="flex items-center gap-4">
+            <img 
+              src="assets/images/roihan-outdoor-grade.jpg" 
+              alt="Muhammad Roihan Wicahyo Portrait" 
+              class="w-20 h-20 rounded-2xl object-cover border-2 border-butter shadow-md shrink-0"
+            />
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-butter/20 text-butter text-[10px] font-semibold uppercase tracking-widest mb-1">
+                Verified Profile
+              </span>
+              <h3 class="text-xl font-semibold text-white">Muhammad Roihan Wicahyo</h3>
+              <p class="text-xs text-ink-darkMuted">Civil Engineering Student • Creative Director</p>
+            </div>
+          </div>
+
+          <div class="my-6 space-y-3 pt-6 border-t border-white/10 text-xs sm:text-sm">
+            <div class="flex items-start justify-between gap-4 py-1.5 border-b border-white/[0.06]">
+              <span class="text-ink-darkMuted">Panggilan / Brand</span>
+              <span class="font-medium text-white text-right">Roihan (Ihan) / <span class="font-serif italic text-butter">hanvisuals</span></span>
+            </div>
+            <div class="flex items-start justify-between gap-4 py-1.5 border-b border-white/[0.06]">
+              <span class="text-ink-darkMuted">Tempat, Waktu Lahir</span>
+              <span id="birthInfoDisplay" class="font-medium text-white text-right">Kediri, Februari 2026</span>
+            </div>
+            <div class="flex items-start justify-between gap-4 py-1.5 border-b border-white/[0.06]">
+              <span class="text-ink-darkMuted">Status Studi</span>
+              <span class="font-medium text-white text-right">Mahasiswa Semester 5</span>
+            </div>
+            <div class="flex items-start justify-between gap-4 py-1.5 border-b border-white/[0.06]">
+              <span class="text-ink-darkMuted">Program Studi</span>
+              <span class="font-medium text-white text-right">S1 Teknik Sipil</span>
+            </div>
+            <div class="flex items-start justify-between gap-4 py-1.5">
+              <span class="text-ink-darkMuted">Institusi</span>
+              <span class="font-medium text-butter text-right">Fakultas Teknik — Universitas Brawijaya</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+            <span class="text-[11px] text-ink-darkMuted">Ingin mengunduh CV atau berdiskusi langsung?</span>
+            <a href="#contact" class="btn-butter px-4 py-2 rounded-full text-xs font-semibold shrink-0">
+              Hubungi Saya
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 7 Cols: Detailed Bio & Hybrid Positioning -->
+        <div class="lg:col-span-7 bg-cream/70 rounded-3xl p-7 sm:p-10 border border-black/[0.06] flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink-muted">
+              <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
+              <span>DATA PRIBADI &amp; ETOS KERJA</span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-medium tracking-tight text-ink">
+              Perpaduan analisis <span class="font-serif italic font-normal">keteknikan sipil</span>, estetika visual, dan inovasi digital.
+            </h3>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+              Lahir di <strong class="text-ink font-medium">Kediri</strong> dan saat ini menempuh studi <strong class="text-ink font-medium">Semester 5 di Departemen Teknik Sipil, Fakultas Teknik Universitas Brawijaya (FT-UB)</strong>, saya membangun portofolio lintas-disiplin yang menghubungkan tiga pilar utama:
+            </p>
+          </div>
+
+          <!-- 3 Hybrid Value Rows -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="bg-white p-4 rounded-2xl border border-black/[0.05]">
+              <div class="w-8 h-8 rounded-lg bg-slateEng text-white flex items-center justify-center mb-3">
+                <i data-lucide="compass" class="w-4 h-4"></i>
+              </div>
+              <h4 class="text-sm font-semibold text-ink">1. Civil Engineering</h4>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
+                Pemodelan BIM 3D dengan Revit, drafting presisi AutoCAD, analisis struktur SAP2000, serta otomasi lembar kerja teknik di Ms. Excel.
+              </p>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl border border-black/[0.05]">
+              <div class="w-8 h-8 rounded-lg bg-butter text-obsidian flex items-center justify-center mb-3">
+                <i data-lucide="clapperboard" class="w-4 h-4"></i>
+              </div>
+              <h4 class="text-sm font-semibold text-ink">2. hanvisuals Studio</h4>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
+                Produksi video sinematik, pengambilan konten media sosial, color grading Lightroom, dan desain grafis kampanye visual.
+              </p>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl border border-black/[0.05]">
+              <div class="w-8 h-8 rounded-lg bg-obsidian text-butter flex items-center justify-center mb-3">
+                <i data-lucide="terminal" class="w-4 h-4"></i>
+              </div>
+              <h4 class="text-sm font-semibold text-ink">3. Vibecoding</h4>
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
+                Pengembangan aplikasi web statis &amp; kalkulator teknis berbasis AI-assisted programming yang cepat, responsif, dan siap pakai.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3.4B SKILLS & SOFTWARE ARSENAL (3 Pillar Cards from PRD.md)           -->
+  <!-- ===================================================================== -->
+  <section id="skills" class="py-20 md:py-28 bg-cream/50 border-t border-black/[0.06]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink-muted">
+            <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
+            <span>TECHNICAL &amp; CREATIVE STACK</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-medium tracking-tight text-ink">
+            Software &amp; <span class="font-serif italic font-normal">Core Competencies</span>
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-ink-muted max-w-md">
+          Dikelompokkan ke dalam 3 pilar keahlian utama yang menunjang pekerjaan teknis rekayasa sipil, pasca-produksi visual, dan pengembangan teknologi.
+        </p>
+      </div>
+
+      <!-- 3 Pillar Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Pillar 1: Engineering & Structure -->
+        <div class="editorial-card bg-white rounded-3xl p-7 sm:p-8 border border-black/[0.07] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-full bg-slateEng text-white text-[11px] font-semibold tracking-wide">
+                01 • ENGINEERING
+              </span>
+              <div class="w-10 h-10 rounded-2xl bg-slateEng/10 text-slateEng flex items-center justify-center">
+                <i data-lucide="building-2" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-semibold text-ink mb-2">Engineering &amp; Structure</h3>
+            <p class="text-xs sm:text-sm text-ink-muted mb-6 leading-relaxed">
+              Komputasi teknis, permodelan Building Information Modeling (BIM), analisis beban kerangka struktur, dan pelaporan keteknikan.
+            </p>
+
+            <ul class="space-y-3">
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-slateEng"></span>
+                  <span class="text-sm font-semibold text-ink">Autodesk Revit</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">3D BIM Modeling</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-slateEng"></span>
+                  <span class="text-sm font-semibold text-ink">AutoCAD</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">2D/3D CAD Drafting</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-slateEng"></span>
+                  <span class="text-sm font-semibold text-ink">SAP2000</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Structural Analysis</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-slateEng"></span>
+                  <span class="text-sm font-semibold text-ink">Microsoft Excel</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Engineering Calc</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-slateEng"></span>
+                  <span class="text-sm font-semibold text-ink">Microsoft Word</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Technical Reports</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-black/[0.06] flex items-center justify-between text-xs text-ink-muted">
+            <span>Fakultas Teknik UB</span>
+            <span class="font-semibold text-slateEng">Civil Engineering Core</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Visual & Post-Production (hanvisuals) -->
+        <div class="editorial-card bg-obsidian text-white rounded-3xl p-7 sm:p-8 border border-white/10 flex flex-col justify-between shadow-xl">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-full bg-butter text-obsidian text-[11px] font-bold tracking-wide">
+                02 • HANVISUALS
+              </span>
+              <div class="w-10 h-10 rounded-2xl bg-white/10 text-butter flex items-center justify-center">
+                <i data-lucide="film" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Visual &amp; Post-Production <span class="font-serif italic font-normal text-butter">(hanvisuals)</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-ink-darkMuted mb-6 leading-relaxed">
+              Creative studio mandiri yang melayani video editing, cinematic videos, produksi konten media sosial, color grading, dan desain grafis.
+            </p>
+
+            <ul class="space-y-3">
+              <li class="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] border border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-butter"></span>
+                  <span class="text-sm font-semibold text-white">CapCut</span>
+                </div>
+                <span class="text-[11px] font-medium text-butter bg-white/10 px-2.5 py-1 rounded-md">Cinematic Video Editing</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] border border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-butter"></span>
+                  <span class="text-sm font-semibold text-white">Adobe Lightroom</span>
+                </div>
+                <span class="text-[11px] font-medium text-butter bg-white/10 px-2.5 py-1 rounded-md">Color Grading &amp; Tone</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] border border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-butter"></span>
+                  <span class="text-sm font-semibold text-white">Adobe Photoshop</span>
+                </div>
+                <span class="text-[11px] font-medium text-butter bg-white/10 px-2.5 py-1 rounded-md">Compositing &amp; Retouch</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] border border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-butter"></span>
+                  <span class="text-sm font-semibold text-white">Canva</span>
+                </div>
+                <span class="text-[11px] font-medium text-butter bg-white/10 px-2.5 py-1 rounded-md">Social Media &amp; Deck</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-white/[0.06] border border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-butter"></span>
+                  <span class="text-sm font-semibold text-white">Content Production</span>
+                </div>
+                <span class="text-[11px] font-medium text-butter bg-white/10 px-2.5 py-1 rounded-md">Directing &amp; Take Content</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-ink-darkMuted">
+            <span>Creative Brand Studio</span>
+            <span class="font-serif italic text-butter text-sm">hanvisuals</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Tech & Vibecoding -->
+        <div class="editorial-card bg-white rounded-3xl p-7 sm:p-8 border border-black/[0.07] flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-full bg-butter-subtle border border-butter text-obsidian text-[11px] font-semibold tracking-wide">
+                03 • VIBECODING
+              </span>
+              <div class="w-10 h-10 rounded-2xl bg-butter/30 text-obsidian flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-semibold text-ink mb-2">Tech &amp; Vibecoding</h3>
+            <p class="text-xs sm:text-sm text-ink-muted mb-6 leading-relaxed">
+              Pengembangan aplikasi web modern berbasis AI-assisted programming, automasi alur kerja produktivitas, dan eksplorasi teknologi digital.
+            </p>
+
+            <ul class="space-y-3">
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="text-sm font-semibold text-ink">AI-Assisted Dev</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Vibecoding Workflow</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="text-sm font-semibold text-ink">Prompt Architecture</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">PRD &amp; Design Systems</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="text-sm font-semibold text-ink">Web Scaffolding</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">HTML5, Tailwind, JS</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="text-sm font-semibold text-ink">Git &amp; GitHub Pages</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Zero-Backend Deploy</span>
+              </li>
+              <li class="flex items-center justify-between p-3 rounded-xl bg-canvas border border-black/[0.04]">
+                <div class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                  <span class="text-sm font-semibold text-ink">Workflow Automation</span>
+                </div>
+                <span class="text-[11px] font-medium text-ink-muted bg-white px-2.5 py-1 rounded-md border border-black/[0.06]">Custom Web Tools</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-black/[0.06] flex items-center justify-between text-xs text-ink-muted">
+            <span>Client-Side Architecture</span>
+            <span class="font-semibold text-ink">Modern Web Builder</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3.5 CONTACT & SOCIAL LINKS SECTION (ORIXO CTA + Obsidian Footer)      -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-20 md:py-28 bg-canvas">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Editorial CTA Card (Mirrors Reference Image 2 right card "Let's create your breakthrough together") -->
+      <div class="bg-white rounded-3xl p-8 sm:p-12 lg:p-16 border border-black/[0.08] shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Left Copy -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink-muted">
+              <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
+              <span>CTA • COLLABORATION &amp; FREELANCE</span>
+            </div>
+            <h2 class="text-3xl sm:text-5xl font-medium tracking-tight text-ink leading-[1.12]">
+              Let's create your breakthrough <span class="font-serif italic font-normal">together.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed max-w-xl">
+              Terbuka untuk kolaborasi proyek <strong class="text-ink">video editing &amp; produksi konten (hanvisuals)</strong>, asistensi <strong class="text-ink">pemodelan BIM/CAD Teknik Sipil</strong>, maupun pembuatan <strong class="text-ink">website portofolio &amp; tools interaktif (Vibecoding)</strong>.
+            </p>
+
+            <!-- Direct Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="https://wa.me/6281334535073?text=Halo%20Roihan,%20saya%20tertarik%20untuk%20berkolaborasi%20dengan%20Anda." target="_blank" rel="noopener" class="btn-butter rounded-full px-6 py-3.5 text-xs font-semibold inline-flex items-center gap-2 shadow-sm">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Chat via WhatsApp</span>
+              </a>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=muhammadroihannn@gmail.com" target="_blank" rel="noopener" class="rounded-full px-6 py-3.5 bg-obsidian text-white text-xs font-semibold hover:bg-black/85 transition-all inline-flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+                <span>Kirim Email</span>
+              </a>
+              <a href="https://www.instagram.com/hanvisuals._?vrfl=MWhkOGE0cGYzajAwOA%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="rounded-full px-5 py-3.5 bg-cream text-ink text-xs font-semibold hover:bg-butter-subtle transition-all inline-flex items-center gap-2">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+                <span>DM @hanvisuals</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Quick Project Brief Composer (Zero-Backend Client-Side WhatsApp/Email Generator) -->
+          <div class="lg:col-span-5 bg-cream/70 rounded-2xl p-6 sm:p-7 border border-black/[0.06] space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-ink">Quick Project Inquiry</h3>
+              <span class="text-[11px] text-ink-muted">Instant Direct Message</span>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label for="inquiryName" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Nama Anda</label>
+                <input id="inquiryName" type="text" placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-black/10 text-xs text-ink focus:outline-none focus:border-obsidian" />
+              </div>
+
+              <div>
+                <label for="inquiryCategory" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Kategori Kebutuhan</label>
+                <select id="inquiryCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-black/10 text-xs text-ink focus:outline-none focus:border-obsidian">
+                  <option value="Visual & Video Production (hanvisuals)">Visual &amp; Video Production (hanvisuals)</option>
+                  <option value="Civil Engineering BIM / CAD / Struktur">Civil Engineering BIM / CAD / Struktur</option>
+                  <option value="Vibecoding Web & Digital Tooling">Vibecoding Web &amp; Digital Tooling</option>
+                  <option value="Kolaborasi Umum / Lainnya">Kolaborasi Umum / Lainnya</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="inquiryMessage" class="block text-[11px] font-semibold uppercase tracking-wider text-ink-muted mb-1">Ringkasan Pesan</label>
+                <textarea id="inquiryMessage" rows="2" placeholder="Ceritakan singkat proyek atau jadwal yang diinginkan..." class="w-full px-3.5 py-2 rounded-xl bg-white border border-black/10 text-xs text-ink focus:outline-none focus:border-obsidian"></textarea>
+              </div>
+
+              <button type="button" onclick="sendQuickInquiry()" class="w-full btn-butter py-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 shadow-sm">
+                <span>Kirim Langsung ke WhatsApp</span>
+                <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER (Obsidian Dark Surface)                                        -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian text-ink-light py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+        
+        <!-- Brand Identity -->
+        <div class="space-y-2">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-butter text-obsidian flex items-center justify-center font-serif italic font-bold">
+              R
+            </div>
+            <span class="font-bold tracking-tight text-white">Muhammad Roihan Wicahyo</span>
+            <span class="text-ink-darkMuted">×</span>
+            <span class="font-serif italic text-butter text-lg">hanvisuals</span>
+          </div>
+          <p class="text-xs text-ink-darkMuted max-w-md">
+            Mahasiswa Semester 5 Teknik Sipil Fakultas Teknik Universitas Brawijaya • Creative Video &amp; Visual Studio • AI-Assisted Vibecoder.
+          </p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://linkedin.com/in/muhammad-roihan-wicahyo" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-white/[0.06] hover:bg-butter hover:text-obsidian border border-white/10 text-xs font-medium transition-all inline-flex items-center gap-2">
+            <i data-lucide="linkedin" class="w-3.5 h-3.5"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://www.instagram.com/hanvisuals._?vrfl=MWhkOGE0cGYzajAwOA%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-white/[0.06] hover:bg-butter hover:text-obsidian border border-white/10 text-xs font-medium transition-all inline-flex items-center gap-2">
+            <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+            <span>@hanvisuals</span>
+          </a>
+          <a href="https://wa.me/6281334535073" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-white/[0.06] hover:bg-butter hover:text-obsidian border border-white/10 text-xs font-medium transition-all inline-flex items-center gap-2">
+            <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=muhammadroihannn@gmail.com" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-white/[0.06] hover:bg-butter hover:text-obsidian border border-white/10 text-xs font-medium transition-all inline-flex items-center gap-2">
+            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-darkMuted">
+        <p>© 2026 Muhammad Roihan Wicahyo (<span class="font-serif italic text-white">hanvisuals</span>). All rights reserved.</p>
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>Available for freelance projects &amp; engineering/creative collaboration</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- VIDEO EMBED & PROJECT DETAIL LIGHTBOX MODAL (PRD 3.3 & DESIGN 6.3)    -->
+  <!-- ===================================================================== -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
+    <!-- Backdrop Fade -->
+    <div id="modalBackdrop" onclick="closeProjectModal()" class="fixed inset-0 bg-obsidian/80 backdrop-blur-sm opacity-0 transition-opacity duration-200 ease-out"></div>
+
+    <!-- Modal Dialog Container -->
+    <div id="modalContent" class="relative z-10 w-full max-w-3xl rounded-3xl bg-obsidian text-white border border-white/15 shadow-2xl overflow-hidden transform scale-95 opacity-0 transition-all duration-200 ease-editorial">
+      
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-white/[0.03]">
+        <div class="flex items-center gap-2.5">
+          <span id="modalCategoryBadge" class="px-3 py-1 rounded-full bg-butter text-obsidian text-[11px] font-bold uppercase tracking-wider">
+            Category
+          </span>
+          <span id="modalCodeIndex" class="text-xs font-serif italic text-ink-darkMuted">01-06</span>
+        </div>
+        <button type="button" onclick="closeProjectModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-butter hover:text-obsidian flex items-center justify-center transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Video Embed / Preview Container (16:9 Responsive Frame) -->
+      <div id="modalMediaContainer" class="relative w-full aspect-video bg-[#0B0C0B] border-b border-white/10 flex items-center justify-center overflow-hidden">
+        <!-- Populated dynamically via JS: either iframe/video or interactive placeholder -->
+      </div>
+
+      <!-- Project Metadata & Description -->
+      <div class="p-6 sm:p-8 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h3 id="modalTitle" class="text-xl sm:text-2xl font-semibold text-white">Judul Proyek</h3>
+          <div id="modalSoftwareTags" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <p id="modalDescription" class="text-xs sm:text-sm text-ink-darkMuted leading-relaxed"></p>
+
+        <!-- Action Bar in Modal Footer -->
+        <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div id="modalFooterNote" class="text-[11px] text-ink-darkMuted">
+            <strong class="text-white">Interactive Media Preview:</strong> Klik tombol di samping untuk membuka media secara penuh.
+          </div>
+          <div class="flex items-center gap-2.5 self-end sm:self-auto">
+            <a id="modalExternalBtn" href="#" target="_blank" rel="noopener" class="hidden rounded-full px-5 py-2 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-all items-center gap-1.5 border border-white/15">
+              <span id="modalExternalBtnText">Buka Tautan</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <button type="button" onclick="closeProjectModal()" class="btn-butter px-5 py-2 rounded-full text-xs font-semibold">
+              Tutup Preview
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CLIENT-SIDE JAVASCRIPT (Modular Data & Smooth Interactions)           -->
+  <!-- ===================================================================== -->
+  <script>
+    // =========================================================================
+    // 1. KONFIGURASI PROFIL PERSONAL (Mudah diedit kapan saja)
+    // =========================================================================
+    const PERSONAL_PROFILE = {
+      fullName: "Muhammad Roihan Wicahyo",
+      nickname: "Roihan / Ihan",
+      birthPlaceAndDate: "Kediri, Februari 2026", // Ubah ke "Kediri, Februari 2006" bila diperlukan
+      studyStatus: "Mahasiswa Semester 5 Teknik Sipil — Fakultas Teknik Universitas Brawijaya",
+      whatsappNumber: "6281334535073", // Nomor WhatsApp aktif
+      email: "muhammadroihannn@gmail.com",
+      instagramBrand: "https://www.instagram.com/hanvisuals._?vrfl=MWhkOGE0cGYzajAwOA%3D%3D&utm_source=qr"
+    };
+
+    // =========================================================================
+    // 2. DATA KARYA MODULAR (4 KARYA UTAMA — PRD 2.5 & 3.3)
+    // =========================================================================
+    const PROJECTS_DATA = [
+      {
+        id: "han-01",
+        index: "01-04",
+        title: "Cinematic Event & Campus Reels Showreel",
+        category: "visual",
+        categoryLabel: "Visual & Media (hanvisuals)",
+        date: "2026 • Creative Direction",
+        tools: ["CapCut", "Adobe Lightroom", "Cinematic Reels"],
+        thumbnail: "https://img.youtube.com/vi/PsygIflVrgU/hqdefault.jpg",
+        fallbackThumbnail: "assets/images/roihan-outdoor-grade.jpg",
+        isVideo: true,
+        mediaType: "youtube",
+        videoEmbedUrl: "https://www.youtube.com/embed/PsygIflVrgU?autoplay=1&rel=0",
+        externalUrl: "https://youtu.be/PsygIflVrgU",
+        externalLabel: "Tonton di YouTube",
+        description: "Rangkaian kompilasi video sinematik dan vertical reels yang diproduksi oleh hanvisuals. Mengutamakan transisi ritmis (speed-ramping), penataan suara atmosferik, serta koreksi warna hangat bergaya film editorial."
+      },
+      {
+        id: "civ-01",
+        index: "02-04",
+        title: "Pemodelan Struktur BIM 3D & Analisis Gedung Bertingkat",
+        category: "civil",
+        categoryLabel: "Civil Engineering",
+        date: "Semester 5 • FT Universitas Brawijaya",
+        tools: ["Autodesk Revit", "SAP2000", "AutoCAD"],
+        thumbnail: "assets/images/gedung-revit-bim.png",
+        fallbackThumbnail: "assets/images/roihan-site-grade.jpg",
+        fullImage: "assets/images/gedung-revit-bim.png",
+        isVideo: false,
+        mediaType: "image",
+        videoEmbedUrl: "",
+        externalUrl: "assets/images/gedung-revit-bim.png",
+        externalLabel: "Lihat Gambar Penuh (HD)",
+        description: "Pemodelan struktural 3D terintegrasi (kolom, balok lantai 2–5, rangka atap rooftop, tie beam, dan pondasi tiang pancang) menggunakan Autodesk Revit 2025 yang dikombinasikan dengan analisis pembebanan struktur pada SAP2000."
+      },
+      {
+        id: "vibe-01",
+        index: "03-04",
+        title: "BeamLab FEA & Structural Mechanics Web Suite",
+        category: "vibecoding",
+        categoryLabel: "Vibecoding & Tech",
+        date: "2026 • Google AI Studio App",
+        tools: ["BeamLab FEA", "Vibecoding", "JavaScript"],
+        thumbnail: "assets/images/beamlab-mockup.jpg",
+        fallbackThumbnail: "assets/images/beamlab-app.jpg",
+        fullImage: "assets/images/beamlab-mockup-full.jpg",
+        isVideo: false,
+        mediaType: "app",
+        videoEmbedUrl: "https://ai.studio/apps/50d102c5-263d-4888-a1e7-6a0eaf828df0",
+        externalUrl: "https://ai.studio/apps/50d102c5-263d-4888-a1e7-6a0eaf828df0",
+        externalLabel: "Buka Aplikasi BeamLab",
+        description: "Aplikasi web analisis mekanika rekayasa dan struktur balok berbasis Finite Element Analysis (FEA) interaktif (BeamLab v1.0). Menghitung reaksi tumpuan, diagram bidang gaya lintang (SFD), momen lentur (BMD), lendutan (deflection), serta AI structural mechanics assistant terintegrasi."
+      },
+      {
+        id: "vibe-02",
+        index: "04-04",
+        title: "Editorial Portfolio & Creative Studio Web Architecture",
+        category: "vibecoding",
+        categoryLabel: "Vibecoding & Tech",
+        date: "2026 • GitHub Pages Ready",
+        tools: ["Vibecoding", "Tailwind CSS", "GitHub Pages"],
+        thumbnail: "assets/images/mockup-laptop.jpg",
+        fallbackThumbnail: "assets/images/mockup-laptop-full.jpg",
+        fullImage: "assets/images/mockup-laptop-full.jpg",
+        isVideo: false,
+        mediaType: "image",
+        videoEmbedUrl: "",
+        externalUrl: "assets/images/mockup-laptop-full.jpg",
+        externalLabel: "Lihat Mockup Penuh",
+        description: "Perancangan sistem desain (DESIGN.md & PRD.md) dan implementasi penuh portofolio statis zero-backend yang menggabungkan identitas keteknikan sipil, studio kreatif hanvisuals, dan alur kerja AI-assisted development."
+      }
+    ];
+
+    // =========================================================================
+    // 3. DATA SLIDER CERITA / MISI (ORIXO Mission Carousel)
+    // =========================================================================
+    const STORY_SLIDES = [
+      {
+        tag: "Mission & Identity — 01 / 03",
+        titleHtml: `<span class="font-serif italic font-normal text-ink-muted">My mission</span> is to bridge rigorous civil engineering structure with compelling cinematic storytelling and modern digital tools.`,
+        desc: `Sebagai mahasiswa Semester 5 Teknik Sipil di Fakultas Teknik Universitas Brawijaya, saya terbiasa memecahkan persoalan struktur dengan presisi numerik—dan membawa disiplin yang sama saat menggarap produksi visual di <strong class="text-ink">hanvisuals</strong> maupun merancang web melalui <strong class="text-ink">Vibecoding</strong>.`,
+        img: "assets/images/roihan-site-grade.jpg",
+        caption: "Kunjungan Lapangan & Precast Site — HMS FT-UB",
+        badgeTitle: "HMS FT-UB • Wika Beton Site Visit",
+        badgeSub: "Civil Engineering Field Documentation"
+      },
+      {
+        tag: "Creative Studio — 02 / 03",
+        titleHtml: `<span class="font-serif italic font-normal text-ink-muted">Through hanvisuals,</span> I craft high-retention cinematic videos, social content, and warm editorial photography.`,
+        desc: `Menggunakan ekosistem CapCut, Adobe Lightroom, Adobe Photoshop, dan Canva, <strong class="text-ink">hanvisuals</strong> membantu personal brand, organisasi kampus, dan pelaku bisnis menyampaikan cerita visual yang berkarakter dan bernilai tinggi.`,
+        img: "assets/images/roihan-outdoor-grade.jpg",
+        caption: "Natural Bokeh & Color Grading — hanvisuals Studio",
+        badgeTitle: "hanvisuals Creative Direction",
+        badgeSub: "Video Editing • Color Grading • Visual Design"
+      },
+      {
+        tag: "Modern Execution — 03 / 03",
+        titleHtml: `<span class="font-serif italic font-normal text-ink-muted">With Vibecoding,</span> engineering calculations and creative portfolios transform into interactive web experiences.`,
+        desc: `Melalui pendekatan <strong class="text-ink">AI-assisted programming (Vibecoding)</strong>, saya merancang spesifikasi produk (PRD), sistem desain modular, serta aplikasi statis yang cepat dan siap di-deploy ke GitHub Pages.`,
+        img: "assets/images/roihan-editorial-blazer.jpg",
+        caption: "Executive Editorial Portrait — Identity Preserved",
+        badgeTitle: "Vibecoding & Technical Product Builder",
+        badgeSub: "Zero-Backend Architecture • GitHub Pages"
+      }
+    ];
+
+    let currentStoryIndex = 0;
+
+    // =========================================================================
+    // 4. HERO PORTRAIT PERSONA SWITCHER
+    // =========================================================================
+    const HERO_PORTRAITS = {
+      editorial: {
+        src: "assets/images/roihan-editorial-blazer.jpg",
+        title: "Muhammad Roihan Wicahyo",
+        subtitle: "Executive Studio Retouch • 100% Original Identity"
+      },
+      engineering: {
+        src: "assets/images/roihan-site-grade.jpg",
+        title: "Teknik Sipil FT Universitas Brawijaya",
+        subtitle: "HMS FT-UB • Precast Concrete Plant Site"
+      },
+      creative: {
+        src: "assets/images/roihan-editorial-grade.jpg",
+        title: "Founder @hanvisuals",
+        subtitle: "Warm Editorial Tone • Creative Director"
+      }
+    };
+
+    function switchHeroPortrait(mode) {
+      const data = HERO_PORTRAITS[mode];
+      if (!data) return;
+
+      const imgEl = document.getElementById("heroPortraitImg");
+      const titleEl = document.getElementById("heroBadgeTitle");
+      const subEl = document.getElementById("heroBadgeSubtitle");
+
+      imgEl.style.opacity = "0.35";
+      setTimeout(() => {
+        imgEl.src = data.src;
+        titleEl.textContent = data.title;
+        subEl.textContent = data.subtitle;
+        imgEl.style.opacity = "1";
+      }, 140);
+
+      // Update active button state
+      document.querySelectorAll(".portrait-switch-btn").forEach(btn => {
+        btn.className = "portrait-switch-btn px-3 py-1 rounded-full text-[11px] font-medium text-ink-darkMuted hover:text-white transition-all";
+      });
+      const activeBtn = document.getElementById(`portraitBtn-${mode}`);
+      if (activeBtn) {
+        activeBtn.className = "portrait-switch-btn px-3 py-1 rounded-full text-[11px] font-semibold bg-butter text-obsidian transition-all";
+      }
+    }
+
+    // =========================================================================
+    // 5. RENDER & FILTER KARTU KARYA (Featured Works)
+    // =========================================================================
+    function renderProjects(filterCategory = "all") {
+      const grid = document.getElementById("projectsGrid");
+      const filtered = filterCategory === "all"
+        ? PROJECTS_DATA
+        : PROJECTS_DATA.filter(item => item.category === filterCategory);
+
+      grid.innerHTML = filtered.map((project, idx) => {
+        const isDarkCard = idx % 2 === 1;
+        const cardBg = isDarkCard
+          ? "bg-obsidian text-white border-white/10"
+          : "bg-white text-ink border-black/[0.07]";
+        const descColor = isDarkCard ? "text-ink-darkMuted" : "text-ink-muted";
+        const badgeStyle = project.category === "civil"
+          ? "bg-slateEng text-white"
+          : project.category === "visual"
+          ? "bg-butter text-obsidian"
+          : "bg-butter-subtle text-obsidian border border-butter/60";
+
+        return `
+          <article 
+            onclick="openProjectModal('${project.id}')"
+            class="editorial-card cursor-pointer rounded-3xl overflow-hidden border ${cardBg} flex flex-col justify-between group"
+          >
+            <div>
+              <!-- Top Metadata Row (Mirrors ORIXO 01-04 Card Header) -->
+              <div class="px-6 pt-6 pb-4 flex items-center justify-between">
+                <span class="font-serif italic text-sm ${descColor}">${project.index}</span>
+                <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider ${badgeStyle}">
+                  ${project.categoryLabel}
+                </span>
+              </div>
+
+              <!-- Card Title & Short Description -->
+              <div class="px-6 pb-5 space-y-2">
+                <h3 class="text-lg sm:text-xl font-semibold tracking-tight leading-snug group-hover:underline decoration-butter decoration-2 underline-offset-4">
+                  ${project.title}
+                </h3>
+                <p class="text-xs sm:text-sm ${descColor} line-clamp-2 leading-relaxed">
+                  ${project.description}
+                </p>
+              </div>
+            </div>
+
+                <!-- Image / Video Thumbnail Container -->
+            <div class="px-4 pb-4">
+              <div class="relative rounded-2xl overflow-hidden aspect-[16/10] bg-cream">
+                <img 
+                  src="${project.thumbnail}" 
+                  onerror="this.onerror=null;this.src='${project.fallbackThumbnail || project.thumbnail}';"
+                  alt="${project.title}" 
+                  loading="lazy"
+                  class="w-full h-full object-cover object-center transition-transform duration-500 ease-editorial group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"></div>
+
+                <!-- Center Circular Action Pill (Mirrors ORIXO "view project" circle button) -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="w-14 h-14 rounded-full bg-white/95 text-obsidian shadow-lg flex flex-col items-center justify-center scale-95 group-hover:scale-105 group-hover:bg-butter transition-all duration-300">
+                    <i data-lucide="${project.isVideo ? 'play' : project.mediaType === 'app' ? 'cpu' : 'maximize-2'}" class="w-4 h-4 ${project.isVideo ? 'fill-current' : ''}"></i>
+                    <span class="text-[9px] font-bold uppercase tracking-tighter mt-0.5">${project.isVideo ? 'Play' : project.mediaType === 'app' ? 'App' : 'Preview'}</span>
+                  </div>
+                </div>
+
+                <!-- Tool Tags on Bottom of Thumbnail -->
+                <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-1.5">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    ${project.tools.map(tool => `
+                      <span class="px-2.5 py-0.5 rounded-full bg-black/65 backdrop-blur-md text-white text-[10px] font-medium border border-white/15">
+                        ${tool}
+                      </span>
+                    `).join("")}
+                  </div>
+                  ${project.externalUrl ? `
+                    <a href="${project.externalUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="px-2.5 py-0.5 rounded-full bg-butter text-obsidian text-[10px] font-bold hover:bg-butter-hover transition-colors inline-flex items-center gap-1 shadow-sm">
+                      <span>${project.mediaType === 'youtube' ? 'YouTube' : project.mediaType === 'app' ? 'Open App' : 'Full View'}</span>
+                      <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                    </a>
+                  ` : ""}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    function filterProjects(category) {
+      document.querySelectorAll(".filter-pill").forEach(btn => {
+        if (btn.getAttribute("data-filter") === category) {
+          btn.className = "filter-pill active-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-obsidian text-white shadow-sm active:scale-95";
+        } else {
+          btn.className = "filter-pill px-5 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 bg-white text-ink-muted hover:text-ink border border-black/[0.08] active:scale-95";
+        }
+      });
+      renderProjects(category);
+    }
+
+    // =========================================================================
+    // 6. MODAL VIDEO EMBED & LIGHTBOX (PRD 3.3 & DESIGN 6.3)
+    // =========================================================================
+    function openProjectModal(projectId) {
+      const project = PROJECTS_DATA.find(p => p.id === projectId);
+      if (!project) return;
+
+      const modal = document.getElementById("projectModal");
+      const backdrop = document.getElementById("modalBackdrop");
+      const content = document.getElementById("modalContent");
+
+      document.getElementById("modalCategoryBadge").textContent = project.categoryLabel;
+      document.getElementById("modalCodeIndex").textContent = `${project.index} • ${project.date}`;
+      document.getElementById("modalTitle").textContent = project.title;
+      document.getElementById("modalDescription").textContent = project.description;
+
+      const tagsContainer = document.getElementById("modalSoftwareTags");
+      tagsContainer.innerHTML = project.tools.map(t => `
+        <span class="px-3 py-1 rounded-full bg-white/10 text-butter text-xs font-medium border border-white/10">${t}</span>
+      `).join("");
+
+      const mediaContainer = document.getElementById("modalMediaContainer");
+      const extBtn = document.getElementById("modalExternalBtn");
+      const extBtnText = document.getElementById("modalExternalBtnText");
+
+      if (project.externalUrl) {
+        extBtn.href = project.externalUrl;
+        extBtnText.textContent = project.externalLabel || "Buka Tautan";
+        extBtn.classList.remove("hidden");
+        extBtn.classList.add("inline-flex");
+      } else {
+        extBtn.classList.add("hidden");
+        extBtn.classList.remove("inline-flex");
+      }
+
+      // Render media sesuai tipe: YouTube, App (AI Studio), atau High-Res Image (BIM / Mockup)
+      if (project.mediaType === "youtube" && project.videoEmbedUrl) {
+        mediaContainer.innerHTML = `
+          <iframe 
+            src="${project.videoEmbedUrl}" 
+            title="${project.title}"
+            class="w-full h-full border-0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        `;
+      } else if (project.mediaType === "app") {
+        mediaContainer.innerHTML = `
+          <div class="relative w-full h-full flex items-center justify-center bg-[#0B0C0B] overflow-hidden">
+            <img 
+              src="${project.thumbnail}" 
+              alt="${project.title}" 
+              class="w-full h-full object-contain" 
+            />
+            <div class="absolute bottom-4 right-4 z-20">
+              <a href="${project.externalUrl}" target="_blank" rel="noopener" class="btn-butter px-5 py-2.5 rounded-full text-xs font-bold shadow-xl inline-flex items-center gap-2">
+                <span>Buka Aplikasi BeamLab (Google AI Studio)</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      } else if (project.mediaType === "image") {
+        const imgSrc = project.fullImage || project.thumbnail;
+        mediaContainer.innerHTML = `
+          <img 
+            src="${imgSrc}" 
+            alt="${project.title}" 
+            class="w-full h-full object-contain bg-[#0B0C0B]" 
+          />
+        `;
+      } else {
+        mediaContainer.innerHTML = `
+          <img src="${project.thumbnail}" alt="${project.title}" class="w-full h-full object-contain bg-[#0B0C0B]" />
+        `;
+      }
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // Trigger smooth transition (DESIGN.md 6.3)
+      requestAnimationFrame(() => {
+        backdrop.classList.remove("opacity-0");
+        backdrop.classList.add("opacity-100");
+        content.classList.remove("scale-95", "opacity-0");
+        content.classList.add("scale-100", "opacity-100");
+      });
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById("projectModal");
+      const backdrop = document.getElementById("modalBackdrop");
+      const content = document.getElementById("modalContent");
+      const mediaContainer = document.getElementById("modalMediaContainer");
+
+      backdrop.classList.remove("opacity-100");
+      backdrop.classList.add("opacity-0");
+      content.classList.remove("scale-100", "opacity-100");
+      content.classList.add("scale-95", "opacity-0");
+
+      setTimeout(() => {
+        modal.classList.remove("flex");
+        modal.classList.add("hidden");
+        mediaContainer.innerHTML = "";
+        document.body.style.overflow = "";
+      }, 160);
+    }
+
+    // Close modal with Escape key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeProjectModal();
+    });
+
+    // =========================================================================
+    // 7. MISSION STORY SLIDER (ORIXO Reference Image 2)
+    // =========================================================================
+    function changeStorySlide(direction) {
+      currentStoryIndex = (currentStoryIndex + direction + STORY_SLIDES.length) % STORY_SLIDES.length;
+      const slide = STORY_SLIDES[currentStoryIndex];
+
+      document.getElementById("storySlideTag").textContent = slide.tag;
+      document.getElementById("storySlideTitle").innerHTML = slide.titleHtml;
+      document.getElementById("storySlideDesc").innerHTML = slide.desc;
+      document.getElementById("storySlideImg").src = slide.img;
+      document.getElementById("storyPhotoCaption").textContent = slide.caption;
+      document.getElementById("storyImgBadgeTitle").textContent = slide.badgeTitle;
+      document.getElementById("storyImgBadgeSub").textContent = slide.badgeSub;
+
+      const dotsContainer = document.getElementById("storyDots");
+      dotsContainer.innerHTML = STORY_SLIDES.map((_, i) =>
+        i === currentStoryIndex
+          ? `<span class="w-2.5 h-2.5 rounded-full bg-obsidian transition-all"></span>`
+          : `<span class="w-1.5 h-1.5 rounded-full bg-black/20 transition-all"></span>`
+      ).join("");
+    }
+
+    // =========================================================================
+    // 8. QUICK WHATSAPP INQUIRY COMPOSER
+    // =========================================================================
+    function sendQuickInquiry() {
+      const name = document.getElementById("inquiryName").value.trim() || "Klien / Rekan";
+      const category = document.getElementById("inquiryCategory").value;
+      const message = document.getElementById("inquiryMessage").value.trim() || "Saya ingin berdiskusi lebih lanjut mengenai proyek ini.";
+
+      const text = `Halo Roihan, saya ${name}.\n\nKategori: ${category}\nPesan: ${message}`;
+      const url = `https://wa.me/${PERSONAL_PROFILE.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener");
+    }
+
+    // =========================================================================
+    // 9. INITIALIZATION & MOBILE MENU
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      // Populate birth info from config
+      const birthEl = document.getElementById("birthInfoDisplay");
+      if (birthEl) birthEl.textContent = PERSONAL_PROFILE.birthPlaceAndDate;
+
+      // Render initial project grid
+      renderProjects("all");
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+          link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+        });
+      }
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
